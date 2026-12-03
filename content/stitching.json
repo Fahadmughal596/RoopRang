@@ -1,0 +1,31 @@
+{
+  "eyebrow": "Custom Stitching",
+  "titleLine1": "Made For You.",
+  "titleLine2": "Made To Be Remembered.",
+  "subtitle": "A made-to-measure experience, from first conversation to final press.",
+  "steps": [
+    {
+      "title": "Consult",
+      "text": "Share the occasion, the feeling and any reference you love. We listen first."
+    },
+    {
+      "title": "Measure",
+      "text": "Send your measurements or a well-fitting garment — we guide you through it."
+    },
+    {
+      "title": "Stitch",
+      "text": "Your piece is cut to your measurements and embroidered with care."
+    },
+    {
+      "title": "Finish",
+      "text": "Final pressing, checks and a fitting conversation before it reaches you."
+    }
+  ],
+  "formTitle": "Begin your stitching inquiry",
+  "image": "/images/pearl-window-1122.webp",
+  "measurementOptions": [
+    "I will send measurements",
+    "I will send a fitted garment",
+    "Please guide me"
+  ]
+}

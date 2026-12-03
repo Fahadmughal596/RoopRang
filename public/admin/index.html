@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>Rooprang — Admin</title>
+    <link rel="icon" type="image/png" href="/images/logo-white-240.png" />
+    <!-- Netlify Identity: login for the admin panel -->
+    <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+  </head>
+  <body>
+    <!-- Decap CMS (open source, free) — reads config.yml next to this file -->
+    <script src="https://unpkg.com/decap-cms@^3.0.0/dist/decap-cms.js"></script>
+    <script>
+      // Live preview styling: reuse the site's own stylesheet
+      window.addEventListener('load', function () {
+        if (!window.CMS) return;
+        fetch('/').then(function (r) { return r.text(); }).then(function (html) {
+          var m = html.match(/assets\/app-[a-f0-9]+\.css/);
+          if (m) window.CMS.registerPreviewStyle('/' + m[0]);
+        }).catch(function () {});
+      });
+    </script>
+  </body>
+</html>

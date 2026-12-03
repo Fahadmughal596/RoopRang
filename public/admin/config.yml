@@ -1,0 +1,217 @@
+# Rooprang admin panel — Decap CMS
+# Every "Publish" here commits the change to GitHub; Netlify rebuilds the site in ~1–2 minutes.
+backend:
+  name: git-gateway
+  branch: main
+
+# Uncomment to edit content on your own computer while `npx decap-server` runs:
+# local_backend: true
+
+site_url: /
+display_url: /
+logo_url: /images/logo-white-240.png
+
+media_folder: public/uploads
+public_folder: /uploads
+
+collections:
+  # ------------------------------------------------------------------ PRODUCTS
+  - name: products
+    label: "🛍️ Products / Dresses"
+    files:
+      - name: products
+        label: "All products"
+        file: content/products.json
+        fields:
+          - name: items
+            label: Products
+            label_singular: Product
+            widget: list
+            summary: "{{fields.name}} — {{fields.shade}}"
+            fields:
+              - { name: id, label: "ID (short, no spaces, never change after creating — e.g. maroon-gharara-set)", widget: string, pattern: ['^[a-z0-9-]+$', 'Use lowercase letters, numbers and dashes only'] }
+              - { name: name, label: "Product name", widget: string }
+              - { name: shade, label: "Colour name (shown on the shade switcher)", widget: string }
+              - { name: swatch, label: "Swatch colour", widget: color }
+              - { name: ground, label: "Background when selected", widget: select, options: [{ label: "Dark (emerald)", value: dark }, { label: "Light (ivory)", value: light }], default: dark }
+              - { name: short, label: "Short line", widget: string }
+              - { name: description, label: "Description", widget: text }
+              - { name: price, label: "Price (optional — leave empty to hide, e.g. Rs 18,500)", widget: string, required: false }
+              - { name: front, label: "Photo — front view", widget: image }
+              - { name: seated, label: "Photo — editorial / seated", widget: image }
+              - { name: side, label: "Photo — side view", widget: image }
+              - { name: back, label: "Photo — back view", widget: image }
+
+  # ------------------------------------------------------------------ HOMEPAGE
+  - name: homepage
+    label: "🏠 Homepage sections"
+    files:
+      - name: hero
+        label: "1 · Hero (top of page)"
+        file: content/hero.json
+        fields:
+          - { name: eyebrow, label: "Small line above headline", widget: string }
+          - { name: titleLine1, label: "Headline — line 1", widget: string }
+          - { name: titleLine2, label: "Headline — line 2 (gold italic)", widget: string }
+          - { name: subtitle, label: "Subtitle", widget: string }
+          - { name: primaryCta, label: "Gold button text", widget: string }
+          - { name: secondaryCta, label: "Outline button text", widget: string }
+          - { name: edgeLeft, label: "Vertical caption (left edge)", widget: string }
+          - { name: intervalSeconds, label: "Seconds per slide", widget: number, value_type: int, min: 3, max: 20, default: 7 }
+          - name: slides
+            label: Slides
+            label_singular: Slide
+            widget: list
+            summary: "{{fields.label}}"
+            fields:
+              - { name: label, label: "Slide label", widget: string }
+              - { name: image, label: "Photo (portrait works best)", widget: image }
+              - { name: alt, label: "Photo description (for accessibility)", widget: string, required: false }
+              - { name: background, label: "Background colour behind this slide", widget: color, default: "#0A1F18" }
+
+      - name: statement
+        label: "2 · Brand statement"
+        file: content/statement.json
+        fields:
+          - { name: eyebrow, label: "Small line", widget: string }
+          - { name: line1, label: "Big line 1", widget: string }
+          - { name: line2, label: "Big line 2 (gold italic)", widget: string }
+          - { name: body, label: "Paragraph", widget: text }
+          - { name: imageLeft, label: "Left photo", widget: image }
+          - { name: captionLeft, label: "Left caption", widget: string }
+          - { name: imageRight, label: "Right photo", widget: image }
+          - { name: captionRight, label: "Right caption", widget: string }
+
+      - name: collections
+        label: "3 · New Collections (arched cards)"
+        file: content/collections.json
+        fields:
+          - { name: eyebrow, label: "Small line", widget: string }
+          - { name: title, label: "Title", widget: string }
+          - { name: subtitle, label: "Subtitle", widget: string }
+          - name: items
+            label: Cards
+            label_singular: Card
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - { name: title, label: "Card title", widget: string }
+              - { name: line, label: "Card line", widget: string }
+              - { name: image, label: "Photo", widget: image }
+              - { name: link, label: "Opens section", widget: select, options: [{ label: "Explore", value: "#explore" }, { label: "Art of Stitching", value: "#craft" }, { label: "Signature Pieces", value: "#signature" }, { label: "Custom Stitching", value: "#custom-stitching" }, { label: "Our Story", value: "#our-story" }], default: "#explore" }
+
+      - name: explore
+        label: "4 · Explore (shade switcher — uses Products)"
+        file: content/explore.json
+        fields:
+          - { name: eyebrow, label: "Small line", widget: string }
+          - { name: titleLine1, label: "Title line 1", widget: string }
+          - { name: titleLine2, label: "Title line 2", widget: string }
+
+      - name: craft
+        label: "5 · The Art of Stitching (zoom section)"
+        file: content/craft.json
+        fields:
+          - { name: eyebrow, label: "Small line", widget: string }
+          - { name: titleLine1, label: "Title line 1", widget: string }
+          - { name: titleLine2, label: "Title line 2", widget: string }
+          - { name: subtitle, label: "Subtitle", widget: string }
+          - { name: image, label: "Main photo that zooms", widget: image }
+          - name: steps
+            label: "Details (chapters)"
+            label_singular: Detail
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - { name: title, label: "Title", widget: string }
+              - { name: text, label: "Text", widget: text }
+              - { name: detail, label: "Close-up photo", widget: image }
+              - { name: focusX, label: "Zoom point — across (0 = left, 100 = right)", widget: number, value_type: int, min: 0, max: 100 }
+              - { name: focusY, label: "Zoom point — down (0 = top, 100 = bottom)", widget: number, value_type: int, min: 0, max: 100 }
+              - { name: zoom, label: "Zoom amount (1 = none, 2.5 = close)", widget: number, value_type: float, min: 1, max: 3, step: 0.1 }
+
+      - name: signature
+        label: "6 · Signature Pieces (grid)"
+        file: content/signature.json
+        fields:
+          - { name: eyebrow, label: "Small line", widget: string }
+          - { name: title, label: "Title", widget: string }
+          - { name: subtitle, label: "Subtitle", widget: string }
+          - { name: ctaLabel, label: "Button text", widget: string }
+          - name: tiles
+            label: "Tiles (best in groups of 4)"
+            label_singular: Tile
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - { name: title, label: "Title", widget: string }
+              - { name: line, label: "Line", widget: string }
+              - { name: image, label: "Photo", widget: image }
+              - { name: product, label: "Product (for wishlist / inquiry)", widget: relation, collection: products, file: products, value_field: "items.*.id", search_fields: ["items.*.name"], display_fields: ["items.*.name"] }
+
+      - name: stitching
+        label: "7 · Custom Stitching + inquiry form"
+        file: content/stitching.json
+        fields:
+          - { name: eyebrow, label: "Small line", widget: string }
+          - { name: titleLine1, label: "Title line 1", widget: string }
+          - { name: titleLine2, label: "Title line 2", widget: string }
+          - { name: subtitle, label: "Subtitle", widget: string }
+          - name: steps
+            label: "Process steps"
+            label_singular: Step
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - { name: title, label: "Title", widget: string }
+              - { name: text, label: "Text", widget: text }
+          - { name: formTitle, label: "Form heading", widget: string }
+          - { name: image, label: "Photo beside the form", widget: image }
+          - { name: measurementOptions, label: "Measurement choices", widget: list, field: { name: option, label: Option, widget: string } }
+
+      - name: story
+        label: "8 · Our Story"
+        file: content/story.json
+        fields:
+          - { name: eyebrow, label: "Small line", widget: string }
+          - { name: titleLine1, label: "Title line 1", widget: string }
+          - { name: titleLine2, label: "Title line 2 (gold italic)", widget: string }
+          - { name: paragraph1, label: "Paragraph 1", widget: text }
+          - { name: paragraph2, label: "Paragraph 2", widget: text }
+          - { name: ctaLabel, label: "Button text", widget: string }
+          - { name: imageMain, label: "Large photo", widget: image }
+          - { name: imageSmall, label: "Small overlapping photo", widget: image }
+
+      - name: closing
+        label: "9 · Closing + footer text"
+        file: content/closing.json
+        fields:
+          - { name: line1, label: "Big closing line 1", widget: string }
+          - { name: line2, label: "Big closing line 2 (gold italic)", widget: string }
+          - { name: image, label: "Closing photo (opens to full screen)", widget: image }
+          - { name: footerLine1, label: "Footer line 1", widget: string }
+          - { name: footerLine2, label: "Footer line 2", widget: string }
+          - { name: footerAbout, label: "Footer — about the brand", widget: text }
+
+  # ------------------------------------------------------------------ SETTINGS
+  - name: settings
+    label: "⚙️ Settings & contact"
+    files:
+      - name: settings
+        label: "Business details"
+        file: content/settings.json
+        fields:
+          - { name: brandName, label: "Brand name", widget: string }
+          - { name: tagline, label: "Tagline", widget: string }
+          - { name: taglineUrdu, label: "Urdu tagline", widget: string }
+          - { name: taglineUrduMeaning, label: "Urdu tagline — English meaning", widget: string }
+          - { name: whatsapp, label: "WhatsApp number (e.g. 923001234567 — no + or spaces)", widget: string, required: false }
+          - { name: phone, label: "Phone (shown in footer)", widget: string, required: false }
+          - { name: email, label: "Email (shown in footer)", widget: string, required: false }
+          - { name: city, label: "City", widget: string, required: false }
+          - { name: instagram, label: "Instagram link", widget: string, required: false }
+          - { name: facebook, label: "Facebook link", widget: string, required: false }
+          - { name: tiktok, label: "TikTok link", widget: string, required: false }
+          - { name: youtube, label: "YouTube link", widget: string, required: false }
+          - { name: newsletterEndpoint, label: "Newsletter endpoint (optional — leave empty to use Netlify Forms)", widget: string, required: false }
+          - { name: metaDescription, label: "Google description", widget: text }

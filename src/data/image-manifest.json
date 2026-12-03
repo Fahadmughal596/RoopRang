@@ -1,0 +1,132 @@
+{
+  "detail-dupatta": {
+    "width": 320,
+    "height": 400,
+    "widths": [
+      320
+    ]
+  },
+  "detail-hem": {
+    "width": 400,
+    "height": 340,
+    "widths": [
+      400
+    ]
+  },
+  "detail-kurta": {
+    "width": 280,
+    "height": 350,
+    "widths": [
+      280
+    ]
+  },
+  "detail-neckline": {
+    "width": 300,
+    "height": 375,
+    "widths": [
+      300
+    ]
+  },
+  "emerald-back": {
+    "width": 376,
+    "height": 440,
+    "widths": [
+      376
+    ]
+  },
+  "emerald-front": {
+    "width": 739,
+    "height": 1402,
+    "widths": [
+      480,
+      739
+    ]
+  },
+  "emerald-profile": {
+    "width": 376,
+    "height": 446,
+    "widths": [
+      376
+    ]
+  },
+  "emerald-seated-2": {
+    "width": 376,
+    "height": 500,
+    "widths": [
+      376
+    ]
+  },
+  "emerald-seated": {
+    "width": 1122,
+    "height": 1402,
+    "widths": [
+      480,
+      800,
+      1122
+    ]
+  },
+  "logo-white": {
+    "width": 594,
+    "height": 495,
+    "widths": [
+      240,
+      594
+    ]
+  },
+  "pearl-back": {
+    "width": 407,
+    "height": 532,
+    "widths": [
+      407
+    ]
+  },
+  "pearl-front-2": {
+    "width": 709,
+    "height": 1402,
+    "widths": [
+      480,
+      709
+    ]
+  },
+  "pearl-front": {
+    "width": 1122,
+    "height": 1402,
+    "widths": [
+      480,
+      800,
+      1122
+    ]
+  },
+  "pearl-profile": {
+    "width": 407,
+    "height": 330,
+    "widths": [
+      407
+    ]
+  },
+  "pearl-seated-2": {
+    "width": 407,
+    "height": 527,
+    "widths": [
+      407
+    ]
+  },
+  "pearl-seated": {
+    "width": 1122,
+    "height": 1402,
+    "widths": [
+      480,
+      800,
+      1122
+    ]
+  },
+  "pearl-window": {
+    "width": 1122,
+    "height": 1402,
+    "widths": [
+      480,
+      800,
+      1122
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "eyebrow": "Rooprang · Pakistani Couture & Stitching",
+  "titleLine1": "Elegance in",
+  "titleLine2": "Every Thread.",
+  "subtitle": "Where tradition meets timeless elegance.",
+  "primaryCta": "Explore Collections",
+  "secondaryCta": "Discover Rooprang",
+  "edgeLeft": "Rooted in tradition",
+  "slides": [
+    {
+      "label": "Emerald",
+      "image": "/images/emerald-seated-1122.webp",
+      "background": "#0A1F18",
+      "alt": "Model seated by a sunlit window in the emerald green embroidered sharara set"
+    },
+    {
+      "label": "Pearl",
+      "image": "/images/pearl-seated-1122.webp",
+      "background": "#2B2621",
+      "alt": "Model seated on a window ledge in the pearl white sharara set"
+    }
+  ],
+  "intervalSeconds": 7
+}

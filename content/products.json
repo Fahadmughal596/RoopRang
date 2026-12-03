@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "id": "emerald-sharara-set",
+      "name": "Emerald Sharara Set",
+      "shade": "Emerald Green",
+      "swatch": "#1d4a37",
+      "ground": "dark",
+      "short": "Deep green, warmed with gold.",
+      "description": "A straight-cut kurta with a gold embroidered neckline and scattered floral motifs, a full gathered sharara finished with layered gold borders, and a sheer net dupatta edged in gold ribbon.",
+      "price": "",
+      "front": "/images/emerald-front-739.webp",
+      "seated": "/images/emerald-seated-1122.webp",
+      "side": "/images/emerald-profile-376.webp",
+      "back": "/images/emerald-back-376.webp"
+    },
+    {
+      "id": "pearl-sharara-set",
+      "name": "Pearl Sharara Set",
+      "shade": "Pearl White",
+      "swatch": "#f4efe4",
+      "ground": "light",
+      "short": "Soft ivory, quietly luminous.",
+      "description": "The same considered silhouette in pearl white: gold neckline embroidery, floral motifs across kurta and sleeves, a gathered sharara with gold bands, and a dotted net dupatta.",
+      "price": "",
+      "front": "/images/pearl-front-1122.webp",
+      "seated": "/images/pearl-seated-1122.webp",
+      "side": "/images/pearl-profile-407.webp",
+      "back": "/images/pearl-back-407.webp"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "eyebrow": "The Art of Stitching",
+  "titleLine1": "Crafted With Care.",
+  "titleLine2": "Made With Character.",
+  "subtitle": "Look closer. Every detail was decided by hand.",
+  "image": "/images/emerald-seated-1122.webp",
+  "steps": [
+    {
+      "title": "The Neckline",
+      "text": "A dense band of gold embroidery frames the neckline — the first detail the eye finds, and the one that sets the tone for the whole piece.",
+      "detail": "/images/detail-neckline-300.webp",
+      "focusX": 46,
+      "focusY": 21,
+      "zoom": 2.4
+    },
+    {
+      "title": "Scattered Motifs",
+      "text": "Floral sprays are spaced across the kurta and sleeves so the fabric still breathes between them. Restraint is part of the design.",
+      "detail": "/images/detail-kurta-280.webp",
+      "focusX": 42,
+      "focusY": 40,
+      "zoom": 1.9
+    },
+    {
+      "title": "Layered Borders",
+      "text": "The sharara hem carries stacked gold bands and a scalloped edge, giving the gathered fabric weight and a graceful fall with every step.",
+      "detail": "/images/detail-hem-400.webp",
+      "focusX": 36,
+      "focusY": 88,
+      "zoom": 2.2
+    },
+    {
+      "title": "The Net Dupatta",
+      "text": "Sheer net, dotted with gold and finished with a ribbon border — light enough to drape, structured enough to frame.",
+      "detail": "/images/detail-dupatta-320.webp",
+      "focusX": 84,
+      "focusY": 80,
+      "zoom": 2.1
+    }
+  ]
+}

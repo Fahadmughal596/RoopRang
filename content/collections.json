@@ -1,0 +1,31 @@
+{
+  "eyebrow": "New Arrivals",
+  "title": "New Collections",
+  "subtitle": "Four ways to wear the Rooprang story.",
+  "items": [
+    {
+      "title": "Festive Wear",
+      "line": "For the evenings you will remember.",
+      "image": "/images/emerald-seated-1122.webp",
+      "link": "#signature"
+    },
+    {
+      "title": "Embroidered Suits",
+      "line": "Gold thread, placed with intention.",
+      "image": "/images/pearl-front-1122.webp",
+      "link": "#craft"
+    },
+    {
+      "title": "Luxury Pret",
+      "line": "Ease, without letting go of grace.",
+      "image": "/images/pearl-window-1122.webp",
+      "link": "#explore"
+    },
+    {
+      "title": "Custom Stitching",
+      "line": "Cut to you, finished by hand.",
+      "image": "/images/emerald-front-739.webp",
+      "link": "#custom-stitching"
+    }
+  ]
+}

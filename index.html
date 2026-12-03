@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Rooprang — Elegance in Every Thread</title>
+    <meta name="description" content="Rooprang — premium Pakistani women's clothing: embroidered festive wear and custom stitching, made with care." />
+    <meta name="theme-color" content="#0E2B21" />
+    <link rel="icon" type="image/png" href="images/logo-white-240.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Jost:wght@300;400;500&family=Noto+Nastaliq+Urdu:wght@400;500&display=swap" />
+    <link rel="preload" as="image" type="image/avif" imagesrcset="images/emerald-seated-480.avif 480w, images/emerald-seated-800.avif 800w, images/emerald-seated-1122.avif 1122w" imagesizes="(max-width: 900px) 100vw, 52vw" fetchpriority="high" />
+    <link rel="preload" as="image" href="images/logo-white-594.png" />
+    <script>
+      document.documentElement.classList.add('js');
+      // Admin-panel invite / password links land here — hand them to /admin
+      if (/(invite|recovery|confirmation|email_change)_token=/.test(location.hash)) location.replace('/admin/' + location.hash);
+    </script>
+    <!--CSS-->
+    <noscript><style>.preloader{display:none}</style></noscript>
+  </head>
+  <body>
+    <div id="root"></div>
+    <!-- Netlify Forms: static copies so Netlify detects the fields at deploy time (the React forms post to these) -->
+    <form name="inquiry" data-netlify="true" netlify-honeypot="bot-field" hidden>
+      <input name="bot-field" /><input name="name" /><input name="phone" /><input name="piece" />
+      <input name="occasion" /><input name="measure" /><textarea name="message"></textarea>
+    </form>
+    <form name="newsletter" data-netlify="true" hidden><input type="email" name="email" /></form>
+    <!--JS-->
+  </body>
+</html>

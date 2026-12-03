@@ -1,0 +1,32 @@
+{
+  "eyebrow": "Rooprang Festive",
+  "title": "Signature Pieces",
+  "subtitle": "The sets that define the house.",
+  "ctaLabel": "Have one made for you",
+  "tiles": [
+    {
+      "title": "Emerald Sharara Set",
+      "line": "Deep green, warmed with gold.",
+      "image": "/images/emerald-front-739.webp",
+      "product": "emerald-sharara-set"
+    },
+    {
+      "title": "Pearl, at the Window",
+      "line": "Soft ivory, quietly luminous.",
+      "image": "/images/pearl-seated-2-407.webp",
+      "product": "pearl-sharara-set"
+    },
+    {
+      "title": "The Tasselled Back",
+      "line": "A finish meant to be seen leaving.",
+      "image": "/images/emerald-back-376.webp",
+      "product": "emerald-sharara-set"
+    },
+    {
+      "title": "Pearl Sharara Set",
+      "line": "Gold bands, gathered fullness.",
+      "image": "/images/pearl-front-2-709.webp",
+      "product": "pearl-sharara-set"
+    }
+  ]
+}
